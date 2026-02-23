@@ -1,0 +1,1 @@
+GitHub allows for collaboration through pull requests and issues
